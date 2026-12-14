@@ -42,8 +42,6 @@ TGが手数を増やしてくれる。TGがいることで、相手が裏守備�
 
 ## 採用カード
 
-カードごとのコメントは `_data/decks/tg-hage.yml` の `note` に書くと、画像の下に表示されます。
-
 ### メインデッキ(40枚)
 
 #### このデッキの核となる3枚
@@ -225,10 +223,6 @@ TGやクリッターとのシナジーは言わずもがな。
 かかしとは相性〇。
 </div>
 
-#### 全カード一覧
-
-{% include card-grid.html cards=deck.main dir="tg-hage" %}
-
 
 ### エクストラデッキ(15枚)
 
@@ -351,14 +345,6 @@ TGやクリッターとのシナジーは言わずもがな。
 <img class="neuron" src="{{ '/assets/neuron/hope.jpg' | relative_url }}" alt="No.39 希望皇ホープ">
 <img class="neuron" src="{{ '/assets/neuron/mellow-gaist.jpg' | relative_url }}" alt="イビリチュア・メロウガイスト">
 </div>
-
-#### 全カード一覧
-
-{% include card-grid.html cards=deck.extra dir="tg-hage" %}
-
-### サイドデッキ(15枚)
-
-{% include card-grid.html cards=deck.side dir="tg-hage" %}
 
 ## 採用を検討したカード
 
