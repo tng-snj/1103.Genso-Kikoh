@@ -63,7 +63,7 @@ th { background: var(--panel); }
 
 h4 { margin: 0 0 8px; font-size: 1.05rem; }
 .card-feature { overflow: hidden; margin: 20px 0 28px; padding-bottom: 16px; border-bottom: 1px dashed var(--line); }
-.card-feature img { float: left; width: 96px; margin: 4px 16px 8px 0; border-radius: 4px; }
+.card-feature img { float: none; display: inline-block; width: 80px; margin: 0 6px 8px 0; border-radius: 4px; }
 .card-feature p { margin: 0 0 10px; }
 .card-feature.multi img { float: none; display: inline-block; width: 80px; margin: 0 6px 8px 0; }
 td:nth-child(2), td:nth-child(3), th:nth-child(2), th:nth-child(3) { white-space: nowrap; }
@@ -94,7 +94,6 @@ th:nth-child(2) { width: 3.2em; }
 th:nth-child(3) { width: 4.4em; }
 
 /* 解説ブロックは画像を上に並べる形で統一 */
-.card-feature img { float: none; display: inline-block; width: 80px; margin: 0 6px 8px 0; }
 .card-feature h4 { margin-top: 4px; }
 
 /* 相性表：デッキ名を改行させない */
