@@ -88,6 +88,143 @@ TGが手数を増やしてくれる。TGがいることで、相手が裏守備�
 場に守備表示モンスターがいないと打てないので注意。
 </div>
 
+#### その他の採用カード
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/hakamori-teisatsusha.jpg' | relative_url }}" alt="">
+
+#### 墓守の偵察者（3枚）
+
+準レギュラー。守備2000でハイビートに強い。
+
+このデッキではジャンドや暗黒界相手にショックルーラーを立てる役割と、ハイビート相手にスキを見てナチュルエクストリオ＋ゼンマイスターを決めに行く役割の2つを担っている。3枚採用。だぶついても一応カオスポッドでデッキに返すという技がある。
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/kikouhei-granel-a.jpg' | relative_url }}" alt="">
+
+#### 機皇兵グランエル・アイン（2枚）
+
+召喚時に相手モンスターの攻撃力を半減する能力を持つので、単体で攻撃力3200までのモンスター（シエンやクリスティアなど）を超えることができる。素引きしてもそこそこやれるのがいいところ。
+
+地属性なのでストライカーと一緒にバルキオンになることができる。奈落に落ちるとカオスインフィニティが腐るので2枚の採用。
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/critter.jpg' | relative_url }}" alt="">
+
+#### クリッター（1枚）
+
+リバースモンスターとの相性が良く、そのすべてをサーチ可能なので採用。
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/destructotron.jpg' | relative_url }}" alt="">
+
+#### ディストラクター（1枚）
+
+対ビートの破壊神。突然飛んできて泡を吹いて倒れるデュエリスト多数。
+
+謙虚等で一度でも見えると相手にブラフを許さないので、罠が重たいこのデッキにとっては存在そのものが価値。エンドフェイズに自壊するためバルキオンにしたり、ランク4にしたり、召喚師の餌にしたりとなにかしら処理する必要がある。
+</div>
+
+<div class="card-feature multi" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/tg-striker.jpg' | relative_url }}" alt="">
+<img src="{{ '/assets/cards/tg-hage/tg-warwolf.jpg' | relative_url }}" alt="">
+<img src="{{ '/assets/cards/tg-hage/tg-rush-rhino.jpg' | relative_url }}" alt="">
+
+#### TG3種（ストライカー3枚・ワーウルフ2枚・ラッシュライノ1枚）
+
+カオスインフィニティのグランエルアイン着地に合わせてワーウルフが展開できるので、召喚師と併せてランク3＋融合体に行けるということは覚えておきたい。
+
+ラッシュライノがいないと上級を展開するまでハイビートに殴られ続けるため、殴り返しのために一枚は入れておきたい。
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/pot-of-duality.jpg' | relative_url }}" alt="">
+
+#### 強欲で謙虚な壺（3枚）
+
+モンスターを伏せて戦うコンボデッキなので3投。
+
+謙虚でTGを拾ってリバモンを伏せたり、リバモンを拾ってTGを伏せるとアドが取れたりすることもある。このデッキだと謙虚で拾って無難なカードはモンスター全般とカオスインフィニティ、かかしあたり。
+</div>
+
+<div class="card-feature multi" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/cyclone.jpg' | relative_url }}" alt="">
+<img src="{{ '/assets/cards/tg-hage/monster-reborn.jpg' | relative_url }}" alt="">
+
+#### サイクロン（2枚）と死者蘇生（1枚）
+
+永続に弱いので義務。手数がないため蘇生は必須。
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/creature-swap.jpg' | relative_url }}" alt="">
+
+#### 強制転移（2枚）
+
+TGやクリッターとのシナジーは言わずもがな。
+
+それだけではなく、ディストラクターを送り付けると相手の場で自害したり、召喚師を送り付けるとなぜかリリースまでは処理するため2面取れたりする。（メカザウルスが出てきたり、アドレイションが出てきてびっくりすることもある。）
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/solemn-warning.jpg' | relative_url }}" alt="">
+
+#### 神の警告（2枚）
+
+ガイアドレイクに対してトリシューラさえさせなければ勝てるため2枚。
+
+でもライフきついのでデモチェのほうがいいかもしれない。
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/scrap-iron-scarecrow.jpg' | relative_url }}" alt="">
+
+#### くず鉄のかかし（2枚）
+
+このデッキは1枚で機能しないカードが多い紙束なので、とにかく時間を稼いでパーツを集める必要がある。という意味で最適のカード。
+
+召喚師を生き残らせるためだけにミラーフォースや奈落を切るのは馬鹿らしいため、かかしがあると非常に安心できる。多面展開を強要するので、カオスポッドやヴァルバロイド、つり天井との相性も良い。
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/tsuritenjou.jpg' | relative_url }}" alt="">
+
+#### つり天井（1枚）
+
+裏守備を置いたまま全体除去がしたいので、激流葬ではなくこちらが入っています。
+</div>
+
+<div class="card-feature multi" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/bottomless-trap-hole.jpg' | relative_url }}" alt="">
+<img src="{{ '/assets/cards/tg-hage/dimensional-prison.jpg' | relative_url }}" alt="">
+
+#### 奈落の落とし穴（1枚）と次元幽閉（1枚）
+
+なんとなく散らしている。自由枠。
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/seven-tools.jpg' | relative_url }}" alt="">
+
+#### 盗賊の七つ道具（2枚）
+
+カオスインフィニティに飛んでくる警告や七つ道具に当てたい。
+</div>
+
+<div class="card-feature multi" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/mirror-force.jpg' | relative_url }}" alt="">
+<img src="{{ '/assets/cards/tg-hage/dark-hole.jpg' | relative_url }}" alt="">
+
+#### 聖なるバリア －ミラーフォース－（1枚）とブラック・ホール（1枚）
+
+自由枠。デッキが弱いのでこういうカードがないとアドが取れない。
+
+かかしとは相性〇。
+</div>
+
 #### 全カード一覧
 
 {% include card-grid.html cards=deck.main dir="tg-hage" %}
