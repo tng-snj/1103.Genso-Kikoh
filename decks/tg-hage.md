@@ -48,8 +48,8 @@ TGが手数を増やしてくれる。TGがいることで、相手が裏守備�
 
 #### このデッキの核となる3枚
 
-<div class="card-feature" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/gensou-shoukanshi.jpg' | relative_url }}" alt="幻想召喚師">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/gensou-shoukanshi.jpg' | relative_url }}" alt="幻想召喚師">
 
 #### 幻想召喚師（3枚）
 
@@ -60,8 +60,8 @@ TGが手数を増やしてくれる。TGがいることで、相手が裏守備�
 融合体を出した後の本体を有効活用できないと簡単にアド損してしまうので、ランク3やレベル5シンクロが出せるようにワーウルフやストライカーを残してめくることを意識したい。
 </div>
 
-<div class="card-feature" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/chaos-pod.jpg' | relative_url }}" alt="カオスポッド">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/chaos-pod.jpg' | relative_url }}" alt="カオスポッド">
 
 #### カオスポッド（2枚）
 
@@ -72,8 +72,8 @@ TGが手数を増やしてくれる。TGがいることで、相手が裏守備�
 強いんだけど攻めるときに手札にあると荷物になるし、カオスポッドからカオスポッドがめくれるといつまでたっても攻められなくなってしまうので、2枚の採用。
 </div>
 
-<div class="card-feature" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/chaos-infinity.jpg' | relative_url }}" alt="カオス・インフィニティ">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/chaos-infinity.jpg' | relative_url }}" alt="カオス・インフィニティ">
 
 #### カオス・インフィニティ（3枚）
 
@@ -234,8 +234,8 @@ TGやクリッターとのシナジーは言わずもがな。
 
 #### 融合体
 
-<div class="card-feature" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/gaia-drake.jpg' | relative_url }}" alt="">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/gaia-drake.jpg' | relative_url }}" alt="地天の騎士ガイアドレイク">
 
 #### 地天の騎士ガイアドレイク（2枚）
 
@@ -246,8 +246,8 @@ TGやクリッターとのシナジーは言わずもがな。
 逆に罠が厚くグランモールや女アサイなどが入っているラギアに対しては防御がペラペラなので、そういった対面ではそもそも別の融合体を使うことを意識したほうが良い。
 </div>
 
-<div class="card-feature" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/barbaroid.jpg' | relative_url }}" alt="">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/barbaroid.jpg' | relative_url }}" alt="極戦機王ヴァルバロイド">
 
 #### 極戦機王ヴァルバロイド（1枚）
 
@@ -258,8 +258,8 @@ TGやクリッターとのシナジーは言わずもがな。
 地味に破壊したモンスターの永久効果無効がついているので、水シンクロの黄泉ガンナーを殴ればそのまま墓地で永久に効果が無効になって帰らぬ人になったりする。チェーンの関係でリバース効果は当たってしまうので注意。
 </div>
 
-<div class="card-feature" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/cyber-twin-dragon.jpg' | relative_url }}" alt="">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/cyber-twin-dragon.jpg' | relative_url }}" alt="サイバー・ツイン・ドラゴン">
 
 #### サイバー・ツイン・ドラゴン（1枚）
 
@@ -268,8 +268,8 @@ TGやクリッターとのシナジーは言わずもがな。
 サイバーツイン＋幻想ハゲ＋グランエルアインでちょうど8000。幻想ハゲをアシッドやライブラリアンに変換していてもワンキルできるので、なめている相手はこれで突然破壊しよう。
 </div>
 
-<div class="card-feature" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/naturia-exterio.jpg' | relative_url }}" alt="">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/naturia-exterio.jpg' | relative_url }}" alt="ナチュル・エクストリオ">
 
 #### ナチュル・エクストリオ（1枚）
 
@@ -347,6 +347,9 @@ TGやクリッターとのシナジーは言わずもがな。
 #### ナチュル・ビースト・TGワンダー・マジシャン・TGハイパー・ライブラリアン（各1枚）
 
 ランク4のホープやメロウガイスト、パルキオン2枚目が欲しい時があるので入れ替えるという手もある。
+
+<img class="neuron" src="{{ '/assets/neuron/hope.jpg' | relative_url }}" alt="No.39 希望皇ホープ">
+<img class="neuron" src="{{ '/assets/neuron/mellow-gaist.jpg' | relative_url }}" alt="イビリチュア・メロウガイスト">
 </div>
 
 #### 全カード一覧
@@ -359,7 +362,8 @@ TGやクリッターとのシナジーは言わずもがな。
 
 ## 採用を検討したカード
 
-<div class="card-feature" markdown="1">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/black-garden.jpg' | relative_url }}" alt="ブラック・ガーデン">
 
 #### ブラック・ガーデン
 
@@ -368,23 +372,26 @@ TGやクリッターとのシナジーは言わずもがな。
 弱くはないけど、二枚目の蘇生みたいな使い心地のためOut。
 </div>
 
-<div class="card-feature" markdown="1">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/psychic-witch.jpg' | relative_url }}" alt="静寂のサイコウィッチ">
 
-#### サイコ・ウィッチ
+#### 静寂のサイコウィッチ
 
 ディストラクターを呼べる地属性★３。
 
 効果破壊されたときの誘発がリバモンと相性いいなと思ったけど、簡単にタイミングを逃すため解雇。
 </div>
 
-<div class="card-feature" markdown="1">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/solemn-judgment.jpg' | relative_url }}" alt="神の宣告">
 
 #### 神の宣告
 
 ライフが重たく、攻めに使うという観点では七つで十分なこともあり解雇。
 </div>
 
-<div class="card-feature" markdown="1">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/book-of-moon.jpg' | relative_url }}" alt="月の書">
 
 #### 月の書
 
