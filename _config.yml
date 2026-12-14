@@ -1,0 +1,6 @@
+title: 1103 デッキ紹介
+description: 遊戯王OCG 1103環境のデッキ構築メモ
+lang: ja
+# リポジトリ名が <ユーザー名>.github.io でない場合は "/リポジトリ名" にする
+baseurl: "/1103.Genso-Kikoh"
+markdown: kramdown

@@ -1,0 +1,15 @@
+{% comment %}
+  使い方: {% include card-grid.html cards=deck.main dir="tg-hage" %}
+{% endcomment %}
+<div class="card-grid">
+{% for card in include.cards %}
+  <figure class="card">
+    <img src="{{ '/assets/cards/' | append: include.dir | append: '/' | append: card.img | append: '.jpg' | relative_url }}" alt="{{ card.name }}" loading="lazy">
+    <figcaption>
+      <span class="card-name">{{ card.name }}</span>
+      <span class="card-count">×{{ card.count }}</span>
+      {% if card.note != "" %}<span class="card-note">{{ card.note }}</span>{% endif %}
+    </figcaption>
+  </figure>
+{% endfor %}
+</div>

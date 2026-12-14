@@ -1,0 +1,52 @@
+# デッキのカードリスト。
+# name: カード名 / count: 枚数 / img: assets/cards/tg-hage/ 内の画像ファイル名 / note: 一言コメント(空欄なら非表示)
+
+main:
+  - { name: "幻想召喚師", count: 3, img: gensou-shoukanshi, note: "" }
+  - { name: "カオスポッド", count: 2, img: chaos-pod, note: "" }
+  - { name: "墓守の偵察者", count: 3, img: hakamori-teisatsusha, note: "" }
+  - { name: "クリッター", count: 1, img: critter, note: "" }
+  - { name: "機皇兵グランエル・アイン", count: 2, img: kikouhei-granel-a, note: "" }
+  - { name: "TGストライカー", count: 3, img: tg-striker, note: "" }
+  - { name: "TGワーウルフ", count: 2, img: tg-warwolf, note: "" }
+  - { name: "ディストラクター", count: 1, img: destructotron, note: "" }
+  - { name: "TGラッシュ・ライノ", count: 1, img: tg-rush-rhino, note: "" }
+  - { name: "強欲で謙虚な壺", count: 3, img: pot-of-duality, note: "" }
+  - { name: "サイクロン", count: 2, img: cyclone, note: "" }
+  - { name: "死者蘇生", count: 1, img: monster-reborn, note: "" }
+  - { name: "ブラック・ホール", count: 1, img: dark-hole, note: "" }
+  - { name: "強制転移", count: 2, img: creature-swap, note: "" }
+  - { name: "カオス・インフィニティ", count: 3, img: chaos-infinity, note: "" }
+  - { name: "神の警告", count: 2, img: solemn-warning, note: "" }
+  - { name: "くず鉄のかかし", count: 2, img: scrap-iron-scarecrow, note: "" }
+  - { name: "つり天井", count: 1, img: tsuritenjou, note: "" }
+  - { name: "奈落の落とし穴", count: 1, img: bottomless-trap-hole, note: "" }
+  - { name: "盗賊の七つ道具", count: 2, img: seven-tools, note: "" }
+  - { name: "聖なるバリア －ミラーフォース－", count: 1, img: mirror-force, note: "" }
+  - { name: "次元幽閉", count: 1, img: dimensional-prison, note: "" }
+
+extra:
+  - { name: "地天の騎士ガイアドレイク", count: 2, img: gaia-drake, note: "" }
+  - { name: "ナチュル・エクストリオ", count: 1, img: naturia-exterio, note: "" }
+  - { name: "極戦機王ヴァルバロイド", count: 1, img: barbaroid, note: "" }
+  - { name: "サイバー・ツイン・ドラゴン", count: 1, img: cyber-twin-dragon, note: "" }
+  - { name: "No.30 破滅のアシッド・ゴーレム", count: 1, img: no30-acid-golem, note: "" }
+  - { name: "発条機甲ゼンマイスター", count: 1, img: zenmaister, note: "" }
+  - { name: "No.16 色の支配者ショック・ルーラー", count: 1, img: no16-shock-ruler, note: "" }
+  - { name: "ナチュル・ビースト", count: 1, img: naturia-beast, note: "" }
+  - { name: "ナチュル・バルキオン", count: 1, img: naturia-barkion, note: "" }
+  - { name: "TGワンダー・マジシャン", count: 1, img: tg-wonder-magician, note: "" }
+  - { name: "TGハイパー・ライブラリアン", count: 1, img: tg-hyper-librarian, note: "" }
+  - { name: "A・O・J カタストル", count: 1, img: aoj-catastor, note: "" }
+  - { name: "氷結界の龍 ブリューナク", count: 1, img: brionac, note: "" }
+  - { name: "氷結界の龍 トリシューラ", count: 1, img: trishula, note: "" }
+
+side:
+  - { name: "冥府の使者ゴーズ", count: 1, img: gorz, note: "" }
+  - { name: "ライオウ", count: 2, img: raiou, note: "" }
+  - { name: "D.D.クロウ", count: 3, img: dd-crow, note: "" }
+  - { name: "禁じられた聖槍", count: 2, img: forbidden-lance, note: "" }
+  - { name: "砂塵の大竜巻", count: 2, img: dust-tornado, note: "" }
+  - { name: "ダスト・シュート", count: 1, img: dust-chute, note: "" }
+  - { name: "畳返し", count: 3, img: tatami-gaeshi, note: "" }
+  - { name: "昇天の黒角笛", count: 1, img: black-horn-of-heaven, note: "" }
