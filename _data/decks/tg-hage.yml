@@ -34,7 +34,7 @@ extra:
   - { name: "発条機甲ゼンマイスター", count: 1, img: zenmaister, note: "" }
   - { name: "No.16 色の支配者ショック・ルーラー", count: 1, img: no16-shock-ruler, note: "" }
   - { name: "ナチュル・ビースト", count: 1, img: naturia-beast, note: "" }
-  - { name: "ナチュル・バルキオン", count: 1, img: naturia-barkion, note: "" }
+  - { name: "ナチュル・パルキオン", count: 1, img: naturia-barkion, note: "" }
   - { name: "TGワンダー・マジシャン", count: 1, img: tg-wonder-magician, note: "" }
   - { name: "TGハイパー・ライブラリアン", count: 1, img: tg-hyper-librarian, note: "" }
   - { name: "A・O・J カタストル", count: 1, img: aoj-catastor, note: "" }
