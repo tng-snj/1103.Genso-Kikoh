@@ -66,3 +66,6 @@ h4 { margin: 0 0 8px; font-size: 1.05rem; }
 .card-feature img { float: left; width: 96px; margin: 4px 16px 8px 0; border-radius: 4px; }
 .card-feature p { margin: 0 0 10px; }
 .card-feature.multi img { float: none; display: inline-block; width: 80px; margin: 0 6px 8px 0; }
+td:nth-child(2), td:nth-child(3), th:nth-child(2), th:nth-child(3) { white-space: nowrap; }
+td:first-child { width: 4.5em; }
+td:nth-child(2), td:nth-child(3), th:nth-child(2), th:nth-child(3) { text-align: center; padding: 6px 6px; }
