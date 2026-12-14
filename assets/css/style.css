@@ -92,3 +92,13 @@ th, td { padding: 6px 7px; }
 th:nth-child(1) { width: 4.6em; }
 th:nth-child(2) { width: 3.2em; }
 th:nth-child(3) { width: 4.4em; }
+
+/* 解説ブロックは画像を上に並べる形で統一 */
+.card-feature img { float: none; display: inline-block; width: 80px; margin: 0 6px 8px 0; }
+.card-feature h4 { margin-top: 4px; }
+
+/* 相性表：デッキ名を改行させない */
+th:nth-child(1) { width: 6.2em; }
+td:nth-child(1) { white-space: nowrap; }
+th:nth-child(2) { width: 3em; }
+th:nth-child(3) { width: 4.2em; }
