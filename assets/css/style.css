@@ -107,3 +107,6 @@ th:nth-child(3) { width: 4.2em; }
 .rating b { color: var(--accent); font-size: 1.05rem; margin-left: 2px; }
 .side-plan { background: var(--panel); border-radius: 6px; padding: 10px 14px; margin: 8px 0 28px; font-size: .92rem; }
 .side-plan p { margin: 4px 0; }
+
+/* ハイライト */
+strong.hl { font-weight: 700; background: linear-gradient(transparent 62%, rgba(242,193,78,.45) 62%); padding: 0 1px; }
