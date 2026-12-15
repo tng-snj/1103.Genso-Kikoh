@@ -101,3 +101,9 @@ th:nth-child(1) { width: 6.2em; }
 td:nth-child(1) { white-space: nowrap; }
 th:nth-child(2) { width: 3em; }
 th:nth-child(3) { width: 4.2em; }
+
+/* 対面解説 */
+.rating { margin: -4px 0 12px; color: var(--muted); font-size: .9rem; }
+.rating b { color: var(--accent); font-size: 1.05rem; margin-left: 2px; }
+.side-plan { background: var(--panel); border-radius: 6px; padding: 10px 14px; margin: 8px 0 28px; font-size: .92rem; }
+.side-plan p { margin: 4px 0; }
