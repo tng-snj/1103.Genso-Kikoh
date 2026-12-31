@@ -163,6 +163,14 @@ deck: tg-hage
 永続に弱いので義務です。手数がないため蘇生は必須です。
 </div>
 
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/book-of-moon.jpg' | relative_url }}" alt="月の書">
+
+#### 月の書（1枚）
+
+特にトリシューラやブラックローズなどのシンクロを妨害できる点を評価しての採用です。場に残るため、中途半端に展開されたモンスターをヴァルバロイドでシバいて勝つというプランとの相性もいいです。スキルドレイン避けができたり、リバモンを再利用できたり、パルキオンやクリスティアを退けたり、何かと使い勝手が良いカードです。
+</div>
+
 <div class="card-feature" markdown="1">
 <img src="{{ '/assets/cards/tg-hage/creature-swap.jpg' | relative_url }}" alt="">
 
@@ -171,6 +179,14 @@ deck: tg-hage
 TGやクリッターとのシナジーは言わずもがなです。
 
 それだけではなく、ディストラクターを送り付けると相手の場で自害したり、ハゲを送り付けるとなぜかリリースまでは処理するため2面取れたりします。（対面によってはメカザウルスやアドレイションが出てきてびっくりすることもあります。）
+</div>
+
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/forbidden-lance.jpg' | relative_url }}" alt="">
+
+#### 禁じられた聖槍（2枚）
+
+手札から使える罠対策ということで採用しています。ワンダーマジシャンやトリシューラと合わせてスキルドレイン対策にもなりますし、ディストラクターやガイアドレイクとの相性も良いです。下級の貧弱な打点を補ってくれるという要素もあって使い勝手がいいです。2枚の採用です。
 </div>
 
 <div class="card-feature" markdown="1">
@@ -201,11 +217,10 @@ TGやクリッターとのシナジーは言わずもがなです。
 裏守備を置いたまま全体除去がしたいので、激流葬ではなくこちらが入っています。
 </div>
 
-<div class="card-feature multi" markdown="1">
+<div class="card-feature" markdown="1">
 <img src="{{ '/assets/cards/tg-hage/bottomless-trap-hole.jpg' | relative_url }}" alt="">
-<img src="{{ '/assets/cards/tg-hage/dimensional-prison.jpg' | relative_url }}" alt="">
 
-#### 奈落の落とし穴（1枚）と次元幽閉（1枚）
+#### 奈落の落とし穴（1枚）
 
 なんとなく散らしています。自由枠です。
 </div>
@@ -213,16 +228,15 @@ TGやクリッターとのシナジーは言わずもがなです。
 <div class="card-feature" markdown="1">
 <img src="{{ '/assets/cards/tg-hage/seven-tools.jpg' | relative_url }}" alt="">
 
-#### 盗賊の七つ道具（2枚）
+#### 盗賊の七つ道具（1枚）
 
 カオスインフィニティに飛んでくる警告や七つ道具に当てたいカードです。
 </div>
 
-<div class="card-feature multi" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/mirror-force.jpg' | relative_url }}" alt="">
+<div class="card-feature" markdown="1">
 <img src="{{ '/assets/cards/tg-hage/dark-hole.jpg' | relative_url }}" alt="">
 
-#### 聖なるバリア －ミラーフォース－（1枚）とブラック・ホール（1枚）
+#### ブラック・ホール（1枚）
 
 自由枠です。デッキが弱いのでこういうカードがないとアドが取れません。
 
@@ -341,21 +355,6 @@ TGやクリッターとのシナジーは言わずもがなです。
 あんまり出しませんが、それぞれ役割があるので入れています。
 </div>
 
-#### そのほか自由枠
-
-<div class="card-feature multi" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/naturia-beast.jpg' | relative_url }}" alt="">
-<img src="{{ '/assets/cards/tg-hage/tg-wonder-magician.jpg' | relative_url }}" alt="">
-<img src="{{ '/assets/cards/tg-hage/tg-hyper-librarian.jpg' | relative_url }}" alt="">
-
-#### ナチュル・ビースト・TGワンダー・マジシャン・TGハイパー・ライブラリアン（各1枚）
-
-ランク4のホープやメロウガイスト、パルキオン2枚目が欲しい時があるので入れ替えるという手もあります。
-
-<img class="neuron" src="{{ '/assets/neuron/hope.jpg' | relative_url }}" alt="No.39 希望皇ホープ">
-<img class="neuron" src="{{ '/assets/neuron/mellow-gaist.jpg' | relative_url }}" alt="イビリチュア・メロウガイスト">
-</div>
-
 ## 採用を検討したカード
 
 <div class="card-feature has-neuron" markdown="1">
@@ -384,14 +383,6 @@ TGやクリッターとのシナジーは言わずもがなです。
 #### 神の宣告
 
 ライフが重たく、攻めに使うという観点では七つで十分なこともあり解雇しました。
-</div>
-
-<div class="card-feature has-neuron" markdown="1">
-<img class="neuron" src="{{ '/assets/neuron/book-of-moon.jpg' | relative_url }}" alt="月の書">
-
-#### 月の書
-
-理論上はハゲの融合体を定着させたりリバース使いまわしたり弱くはないはずなのですが、妨害としてみた時にあまりにも下級に打点がなく、殴り返しが難しいゆえによくアド損するため解雇しました。
 </div>
 
 ## 対面の有利不利
