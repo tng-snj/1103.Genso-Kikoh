@@ -122,8 +122,8 @@ deck: tg-hage
 リバースモンスターとの相性が良く、そのすべてをサーチ可能なので採用しています。ハゲやカオポ、サイド後はサイドカードを持ってくるのが主な役割です。ハゲでサクると地味にアドが取れます。
 </div>
 
-<div class="card-feature" markdown="1">
-<img src="{{ '/assets/cards/tg-hage/destructotron.jpg' | relative_url }}" alt="">
+<div class="card-feature has-neuron" markdown="1">
+<img class="neuron" src="{{ '/assets/neuron/destructotron.jpg' | relative_url }}" alt="ディストラクター">
 
 #### ディストラクター（1枚）
 
@@ -334,8 +334,8 @@ TGやクリッターとのシナジーは言わずもがなです。
 <strong class="hl">「2ターン後に強制転移で送り付けると勝つ」と書いてあります。</strong>
 </div>
 
-<div class="card-feature has-neuron" markdown="1">
-<img class="neuron" src="{{ '/assets/neuron/mellow-gaist.jpg' | relative_url }}" alt="イビリチュア・メロウガイスト">
+<div class="card-feature" markdown="1">
+<img src="{{ '/assets/cards/tg-hage/mellow-gaist.jpg' | relative_url }}" alt="">
 
 #### イビリチュア・メロウガイスト（1枚）
 
